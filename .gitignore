@@ -1,6 +1,10 @@
 __pycache__
 .env
+<<<<<<< HEAD
 .learn
 .jpg
 .png
 
+=======
+.learn
+>>>>>>> 44e04ef21711c4911d93e1cd19212b398f899fe6
